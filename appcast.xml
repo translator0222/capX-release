@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>CapX</title>
         <item>
+            <title>1.3.1</title>
+            <pubDate>Sun, 29 Nov 2026 22:52:12 +0900</pubDate>
+            <sparkle:version>20811</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/translator0222/capX-release/releases/download/v1.3.1/CapX-1.3.1.zip" length="22120102" type="application/octet-stream" sparkle:edSignature="GEuTZoPoXpDGzj4Ey3ASYBNNOdQCBNoAFpOyk0TWSXeQGfu3US+3329x729pQlc6pcrfxch8eiHacma/16y7Bw=="/>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Mon, 16 Nov 2026 18:27:19 +0900</pubDate>
             <sparkle:version>20785</sparkle:version>
@@ -44,6 +53,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: FWyAK0xIU9uA2PB99bVkW0Ijh9qgyUBbIUj5Nb7vaHW/p51PIw35mIMdRE0YJAUOH5Vdi6qVTNCXSL+kqFPRBw==
-length: 3209
+edSignature: KD+00QMYNEtayf25PQgNhuUUMnFD6mINM03SXOZ8BO3JKd3jlTtF87/UKrkAh0m4lsTUqXoZMGQUVc7fztYiAQ==
+length: 3900
 -->
